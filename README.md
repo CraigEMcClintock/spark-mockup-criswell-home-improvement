@@ -1,2 +1,7 @@
-# spark-mockup-criswell-home-improvement
-Public sample homepage mockup for Criswell Home Improvement (Wellsburg, WV). Demo photos are not the business's own jobs.
+# Criswell Home Improvement — sample homepage
+
+Public **sample** homepage mockup for Criswell Home Improvement in Wellsburg, WV. This is a design preview, not the live business site.
+
+The photos are free-license demo images from Pexels and Wikimedia Commons. They are **not** this business's project photos. See `photos/CREDITS.txt`.
+
+If the `photos/` JPEGs are missing, run `./fetch-photos.sh`.
